@@ -7,6 +7,76 @@ const EventPlanner = () => {
             <header>
                 <h1>Welcome to Event Planner</h1>
             </header>
+            <section className="description">
+                <p>
+                    Plan and organize your events effortlessly with Event Planner, From Birthdays to corporate meeetings, we've got you covered.
+                </p>
+                <button className='get-started-button'>Get Started</button>
+            </section>
+             <section className="event_categories">
+                {/* Social event types */}
+                <ul>
+                    <h2>Social Events:</h2>
+                    <li>Birthday Parties</li>
+                     <li>Anniversarry celebrations</li>
+                     <li>Wedding Receptions</li>
+                     <li>Baby Showers</li>
+                     <li>Graduation parties</li>
+                     <li>Family reunions</li>
+                </ul>
+                {/* Entertainment-based event types */}
+                <ul>
+                    <h2>Entertainment Events:</h2>
+                    <li>Concerts</li>
+                    <li>Music Festivals</li>
+                    <li>Film Screenings</li>
+                    <li>Comedy Shows</li>
+                    <li>Art exhibitions</li>
+                    <li>Culutural events</li>
+                </ul>
+                {/* Community-focused event types */}
+                <ul>
+                    <h2>Community Events:</h2>
+                    <li>Fundraising events</li> 
+                    <li>Charity galas</li>
+                    <li>Volunteer drives</li>
+                    <li>neighborhood block parties</li>
+                    <li>Community festivals</li>
+                    <li>Cultural celebrations</li>
+                </ul>
+                
+            </section>
+             <section className="features">
+            <h2>Features</h2>
+            <ul>
+                <li>Easy Event creation and management</li>
+                <li>Cuztomizable event templates</li>
+                <li>Guest list management</li>
+                <li>Real-time collaboration</li>
+                <li>Reminders and notifications</li>
+            </ul>
+            </section>
+             <section className="testimonials">
+                <h2>Testimonials</h2>
+                <div className='testimonial'>
+                    <p>"Event Planner made organizing my wedding a breeze. Highly Recommended!</p>
+                    <p className="author">- Emily Johnson</p>
+                </div>
+                <div className='testimonial'>
+                    <p>"I use this Event Planner for all my corporate events. Now it saves me for having a baby, too much effort!</p>
+                    <p className="author">- John Smith</p>
+                </div>
+            </section>
+             <section className="contact">
+                <h2>Contact Us</h2>
+                <form>
+                    <input type="text"placeholder="Name"/>
+                    <input type="email"placeholder="email"/>
+                    <textarea placeholder="Message"></textarea>
+                    <button className="submit-button"></button>
+                </form>
+            </section>
+            
         </div>
     );
 };
